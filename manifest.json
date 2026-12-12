@@ -1,0 +1,17 @@
+{
+  "name": "Escalera · remise à niveau en espagnol",
+  "short_name": "Escalera",
+  "description": "Remise à niveau en espagnol, du débutant au bac : jeux, quiz, dialogues et sons.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#2340c8",
+  "icons": [
+    { "src": "icone-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icone-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
